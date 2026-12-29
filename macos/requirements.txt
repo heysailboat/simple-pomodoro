@@ -1,0 +1,8 @@
+# PyObjC 12 dropped Python 3.9 (Apple's built-in python3), but version 12.0 was published claiming to
+# support it, so pip on 3.9 tries to compile it and fails. Hence the split.
+pyobjc-framework-Cocoa>=10,<12; python_version < "3.10"
+pyobjc-framework-UserNotifications>=10,<12; python_version < "3.10"
+pyobjc-framework-ServiceManagement>=10,<12; python_version < "3.10"
+pyobjc-framework-Cocoa>=10; python_version >= "3.10"
+pyobjc-framework-UserNotifications>=10; python_version >= "3.10"
+pyobjc-framework-ServiceManagement>=10; python_version >= "3.10"
